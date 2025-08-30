@@ -1,3 +1,10 @@
+casarest (1.9.2-1kern2) noble; urgency=medium
+
+  [ Athanaseus Javas Ramaila ]
+  * Rebuild release 1.9.2
+
+ -- KERN packaging <packaging@kernsuite.info>  Sat, 30 Aug 2025 19:44:53 +0000
+
 casarest (1.9.2-1kern1) noble; urgency=medium
 
   [ Athanaseus Javas Ramaila ]
