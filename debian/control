@@ -11,7 +11,6 @@ Build-Depends:
  libboost-dev,
  wcslib-dev,
  libcfitsio-dev,
- libboost-system-dev,
  libboost-thread-dev,
  gfortran,liblapack-dev,
  libblas-dev
@@ -20,7 +19,7 @@ Homepage: https://github.com/casacore/casarest/
 
 Package: casarest
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}
+Depends: ${shlibs:Depends}, ${misc:Depends}, casacore-data
 Conflicts: lwimage
 Description: standalone radio interferometric imager derived from CASA 
  The program lwimager (part of synthesis) is the main deliverable.

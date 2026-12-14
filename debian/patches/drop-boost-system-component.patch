@@ -1,0 +1,21 @@
+Description: Do not require the Boost.System library
+ Boost.System has been header-only since Boost 1.69; Boost 1.90 (Ubuntu
+ 26.04) no longer ships a boost_system library or CMake component, so
+ find_package(Boost COMPONENTS system) fails.
+Author: KERN packaging <packaging@kernsuite.info>
+Forwarded: no
+Last-Update: 2026-12-01
+---
+Index: casarest/CMakeLists.txt
+===================================================================
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -64,7 +64,7 @@ find_package(CFITSIO 3.030 REQUIRED) # S
+ find_package(WCSLIB 4.7 REQUIRED)    # needed for CASA
+ find_package(BLAS REQUIRED)
+ find_package(LAPACK REQUIRED)
+-find_package(Boost REQUIRED COMPONENTS thread system)
++find_package(Boost REQUIRED COMPONENTS thread)
+ find_package(HDF5)
+ if(HDF5_FOUND)
+     add_definitions(-DHAVE_HDF5)
